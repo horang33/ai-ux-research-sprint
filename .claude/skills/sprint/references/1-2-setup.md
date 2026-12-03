@@ -30,7 +30,7 @@
 
 ### `Step 2`: 제공 스킬 확인
 
-입력창에 `/`만 입력해 보세요. 오늘 쓰는 스킬 목록이 뜹니다. `situation-scan`, `research-design`, `devil` 같은 이름이 보이면 됩니다.
+입력창에 `/`만 입력해 보세요. 오늘 쓰는 스킬 목록이 뜹니다. `situation-scan`, `research-design`, `devil-check` 같은 이름이 보이면 됩니다.
 
 > *목록이 안 뜨면 폴더를 잘못 연 경우가 대부분입니다. 손을 들어 주세요.*
 

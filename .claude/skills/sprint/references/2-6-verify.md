@@ -1,6 +1,6 @@
 # 2부-6 결론 검증 (15분)
 
-지금 지도에서 여기: 5단계 결론 검증 · 쓰는 스킬: `/devil`
+지금 지도에서 여기: 5단계 결론 검증 · 쓰는 스킬: `/devil-check`
 
 ## EXPLAIN
 
@@ -32,13 +32,13 @@
 > **[Claude에 입력]**
 >
 > ```text
-> /devil 대조 2부_사건/2차/notes/ai-draft-report.md
+> /devil-check 대조 2부_사건/2차/notes/ai-draft-report.md
 > ```
 
 > **[Claude에 입력]**
 >
 > ```text
-> /devil 대조 결과물/분석리포트.html
+> /devil-check 대조 결과물/분석리포트.html
 > ```
 
 대조 결과는 `결과물/대조기록.md`에 쌓입니다. 먼저 적은 문장과 AI가 찾은 문장을 비교해 보세요. 내 리포트에서 고칠 곳이 나왔다면 「○○ 문장 원자료대로 고쳐 줘」라고 말해 고치세요.

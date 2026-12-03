@@ -1,6 +1,6 @@
 # 2부-4 리서치 설계 (20분)
 
-지금 지도에서 여기: 3단계 리서치 설계 · 쓰는 스킬: `/interview-design` 또는 `/survey-design`, 그리고 `/devil`
+지금 지도에서 여기: 3단계 리서치 설계 · 쓰는 스킬: `/interview-design` 또는 `/survey-design`, 그리고 `/devil-check`
 
 ## EXPLAIN
 
@@ -73,7 +73,7 @@
 > **[Claude에 입력]**
 >
 > ```text
-> /devil 결과물/리서치설계안.md
+> /devil-check 결과물/리서치설계안.md
 > ```
 
 반론 중 받아들일 것을 골라 「1번, 3번 반영해서 고쳐 줘」처럼 말하세요. 모두 받아들일 필요는 없습니다.
