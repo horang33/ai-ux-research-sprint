@@ -54,7 +54,11 @@
 '정답'이 오면 2부-5와 같은 방법으로 내려받습니다.
 
 - 주소: `https://github.com/horang33/ai-ux-research-sprint/releases/download/round3/round3.zip`
-- 파일 이름은 `round3.zip`, `2부_사건/3차/` 폴더에 풀고 압축 파일은 지웁니다. 명령과 실패했을 때 안내는 2부-5와 같습니다(`curl -fL` 포함).
+- 수강생에게는 「정답 자료를 내려받습니다. 허락을 구하면 허용을 눌러 주세요」라고 먼저 알립니다. 경로는 운영체제와 상관없이 `/`로 씁니다.
+- 내려받기: `curl -fL -o round3.zip "<주소>"` (PowerShell에서 실행된다면 `curl` 대신 반드시 `curl.exe`). `-f`가 있어야 자료가 아직 안 열렸을 때 오류로 끝납니다.
+- 풀기: `mkdir -p 2부_사건/3차` 뒤 `unzip -o round3.zip -d 2부_사건/3차`. `unzip`이 없으면 `tar -xf round3.zip -C 2부_사건/3차`, 그것도 안 되면 PowerShell `Expand-Archive -Path round3.zip -DestinationPath 2부_사건/3차 -Force`.
+- 다 풀리면 `round3.zip`을 지우고, `2부_사건/3차/answer.html`을 브라우저로 열어 줍니다.
+- 내려받기가 실패하면(404 등) 다시 시도하지 말고, 「강사님이 아직 자료를 열지 않았을 수 있습니다. 손을 들어 주세요」라고 안내하고 멈춥니다. 강사가 열었다고 하면 한 번 더 시도합니다. 그래도 안 되면 위 주소를 수강생에게 보여 주고 브라우저로 내려받아 이 폴더에 넣어 달라고 한 뒤, 넣었다고 하면 압축을 풉니다.
 
 ### 먼저 적기 (정답을 본 뒤)
 
