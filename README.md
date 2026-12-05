@@ -8,6 +8,7 @@
    - 내려받기 주소: https://github.com/horang33/ai-ux-research-sprint/archive/refs/heads/main.zip
    - 또는 https://github.com/horang33/ai-ux-research-sprint 에서 초록색 **Code** 버튼 → **Download ZIP**
    - 압축을 풀면 `ai-ux-research-sprint-main` 폴더가 생깁니다. 이 폴더가 실습 폴더입니다.
+   - 윈도우에서는 같은 이름 폴더가 두 겹(`ai-ux-research-sprint-main` 안에 또 `ai-ux-research-sprint-main`) 생길 수 있습니다. 그럴 땐 `README.md`가 바로 보이는 **안쪽 폴더**가 실습 폴더입니다.
 2. Claude 데스크톱 앱을 열고 **Code** 탭으로 갑니다.
 3. 폴더 선택에서 **이 폴더 자체**를 고릅니다. 이 폴더를 담고 있는 상위 폴더를 고르면 실습 스킬이 보이지 않습니다.
 4. 입력창에 아래 한 줄을 입력합니다.
